@@ -48,3 +48,8 @@ Pour exécuter le programme :
 - C++
 - Git et GitHub
 - GNU Make
+
+## Auteurs
+
+- Sarah Yahiaoui
+- Katrine Bjorner
