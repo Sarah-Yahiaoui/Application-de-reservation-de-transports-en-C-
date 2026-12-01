@@ -1,0 +1,30 @@
+main: Date.o Temps.o Passagers.o Transport.o Voyages.o  Bus.o Train.o Avion.o main.o
+	g++ Date.o Temps.o Passagers.o  Transport.o Voyages.o Bus.o Train.o Avion.o main.o -o main
+	
+	
+Date.o: Date.h Date.cxx 
+	g++ -c Date.cxx 
+	
+Temps.o: Temps.h Temps.cxx
+	g++ -c Temps.cxx
+	
+Passagers.o: Passagers.h Date.h Passagers.cxx
+	g++ -c Passagers.cxx
+	
+Transport.o : Transport.h Passagers.h Temps.h Transport.cxx
+	g++ -c Transport.cxx
+	
+Voyages.o: Voyages.h Passagers.h Transport.h Date.h Voyages.cxx
+	g++ -c Voyages.cxx
+	
+Bus.o: Bus.h Transport.h Temps.h Bus.cxx
+	g++ -c Bus.cxx
+	
+Train.o: Train.h Transport.h Temps.h Train.cxx
+	g++ -c Train.cxx
+	
+Avion.o: Avion.h Transport.h Temps.h Avion.cxx
+	g++ -c Avion.cxx
+	
+main.o : main.cxx
+	g++ -c main.cxx
